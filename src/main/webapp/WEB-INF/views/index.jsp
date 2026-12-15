@@ -59,7 +59,11 @@
                                 <th>Name</th>
                                 <th>Email</th>
                                 <th>Course</th>
+<<<<<<< HEAD
                                 <th>ADDRESS</th>
+=======
+                                <th>MOBILE</th>
+>>>>>>> 5767834292f386d4f5c65001be82b4a923225ce2
                             </tr>
                             </thead>
                             <tbody>
