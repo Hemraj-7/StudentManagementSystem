@@ -59,6 +59,7 @@
                                 <th>Name</th>
                                 <th>Email</th>
                                 <th>Course</th>
+                                <th>ADDRESS</th>
                             </tr>
                             </thead>
                             <tbody>
