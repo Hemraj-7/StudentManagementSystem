@@ -4,6 +4,3 @@ CREATE TABLE IF NOT EXISTS students (
     email VARCHAR(120) NOT NULL,
     course VARCHAR(100) NOT NULL
 );
-
-
-
